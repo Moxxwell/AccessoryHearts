@@ -1,0 +1,21 @@
+Items: {
+	YharonsHeart: {
+		Tooltip: ""
+		DisplayName: Yharons Heart
+	}
+
+	HeartOfNature: {
+		Tooltip: ""
+		DisplayName: Heart Of Nature
+	}
+
+	CelestialHeart: {
+		DisplayName: Celestial Heart
+		Tooltip: ""
+	}
+
+	HeartOfTerraria: {
+		Tooltip: ""
+		DisplayName: Heart Of Terraria
+	}
+}

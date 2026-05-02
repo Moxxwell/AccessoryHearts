@@ -1,0 +1,13 @@
+Adds new Demon Heart–style items to extend accessory slots.
+Includes optional Calamity support.
+
+- Plantera drops Heart of Nature
+- Moon Lord drops Celestial Heart
+- Yharon (Calamity) drops Yharon’s Heart
+- A secret fourth heart drops from Supreme Witch, Calamitas (Calamity)
+
+This mod modifies accessory slots. While no direct item deletion issues are confirmed, conflicts with other mods may cause unexpected behavior.
+
+Please back up your characters and worlds before use.
+
+Each item permanently increases your accessory slots.
